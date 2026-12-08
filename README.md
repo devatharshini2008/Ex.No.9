@@ -1,7 +1,7 @@
 # Ex.No.9 Exploration of Prompting Techniques for Video Generation
 
-# Date:
-# Reg. No.:
+# Date:8/12/26
+# Reg. No.:212225060047
 
 # Aim:
 To demonstrate the ability of text-to-Video generation tools to reproduce an existing Video by crafting precise prompts. The goal is to identify key elements within the Video and use these details to generate an Video as close as possible to the original.
@@ -51,3 +51,37 @@ Tools/LLMs for Video Generation:
 
 ## Conclusion:
 By using detailed and well-crafted prompts, text-to-Video generation models can be effective in reproducing an Video closely. The quality of the generated Video depends on how accurately the prompt describes the Video's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate Videos that closely match real-world visuals, which is useful for creative and practical applications.
+
+# OUTPUT :
+
+## Prompt 1 – Basic Prompt
+
+A beautiful sunset over a mountain range with a calm river.
+
+### OUPUT
+
+<img width="2048" height="1659" alt="image" src="https://github.com/user-attachments/assets/f4420f29-4d36-4d78-a5e5-d4c9e2257fc6" />
+
+## Prompt 2 – Refined Prompt
+
+A peaceful sunset landscape featuring two large dark purple mountains, a glowing pale yellow sun just above the horizon, and a calm river reflecting warm orange and deep purple colours. The sky transitions smoothly from violet to orange. Small golden reflections shimmer on the water. Minimalist flat cartoon illustration style, smooth shapes, balanced composition and soft lighting.
+
+### OUPUT
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7dbf48e5-2b2a-4b4f-871d-8b1cdb7a38d8" />
+
+## Prompt 3 – Detailed Video Prompt
+
+Create a 6-second animated landscape video showing a peaceful sunset between two angular dark purple mountains. A round pale yellow sun slowly moves towards the horizon. The sky displays a smooth gradient from violet to warm orange. Calm water reflects the sunset colours, with small horizontal golden reflection lines gently shimmering. Use a minimalist flat vector illustration style, smooth shapes, symmetrical composition and soft lighting. Keep the camera stationary throughout the animation. No text, people or trees.
+
+### OUPUT
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/10f56508-6846-4a1a-9873-d86d2c8dbabf" />
+
+## Final Comparison
+
+<img width="1002" height="562" alt="image" src="https://github.com/user-attachments/assets/95c36e62-088e-4bd4-be5f-ca7a25f8923f" />
+
+# RESULT :
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/ad0eba19-620d-4123-a5db-a3c002df9a0e" />
